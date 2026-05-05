@@ -1,0 +1,51 @@
+    <!doctype html>
+    <html>
+        <head>
+            <title>heart</title>
+            <meta charset="utf-8">
+            <style>
+                * { margin: 0; padding: 0; box-sizing: border-box; }
+                body { 
+                    width: 100vw;
+                    height: 100vh;
+                    background: #000;
+                    font-family: Arial, sans-serif;
+                    overflow: hidden;
+                }
+                canvas { 
+                    display: block;
+                    position: absolute;
+                    top: 0;
+                    left: 0;
+                }
+                #textContainer {
+                    position: fixed;
+                    top: 60px;
+                    left: 50%;
+                    transform: translateX(-50%);
+                    color: #ff1493;
+                    font-size: 36px;
+                    font-weight: bold;
+                    text-align: center;
+                    animation: pulse 1.5s ease-in-out infinite;
+                    letter-spacing: 3px;
+                    z-index: 10;
+                }
+                @keyframes pulse {
+                    0%, 100% { 
+                        opacity: 0.5;
+                        transform: translateX(-50%) scale(1);
+                    }
+                    50% { 
+                        opacity: 1;
+                        transform: translateX(-50%) scale(1.05);
+                    }
+                }
+            </style>
+        </head>
+        <body>
+            <div id="textContainer">Tamara Love u</div>
+            <canvas id="c"></canvas>
+            <script src="heart.js"></script>
+        </body>
+    </html>
